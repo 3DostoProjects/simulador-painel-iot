@@ -1,0 +1,10 @@
+# dados pessoais e chaves
+.env
+.streamlit/secrets.toml
+*.db
+
+# arquivos gerados
+.venv/
+__pycache__/
+.vscode/
+.DS_Store
